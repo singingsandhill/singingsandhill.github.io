@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singingsandhill.github.io/sitemap.xml

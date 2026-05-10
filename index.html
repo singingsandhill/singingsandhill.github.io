@@ -1,11 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jisu Kim | Backend Engineer</title>
+  <meta name="description" content="Backend engineer with experience in Django, Spring Boot, Redis, Kafka, LLM operations, and data-driven system development." />
+  <meta property="og:title" content="Jisu Kim | Backend Engineer" />
+  <meta property="og:description" content="Backend engineer with experience in Django, Spring Boot, Redis, Kafka, LLM operations, and data-driven system development." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://singingsandhill.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jisu Kim | Backend Engineer" />
+  <meta name="twitter:description" content="Backend engineer with experience in Django, Spring Boot, Redis, Kafka, LLM operations, and data-driven system development." />
+  <link rel="canonical" href="https://singingsandhill.github.io/" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jisu Kim",
+      "jobTitle": "Backend Engineer",
+      "url": "https://singingsandhill.github.io/",
+      "sameAs": [
+        "https://github.com/singingsandhill",
+        "https://velog.io/@singingsandhill/posts",
+        "https://jisus-gim.notion.site/jisus-gim"
+      ]
+    }
+  </script>
 </head>
 <body>
-    Hello world
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#career">Career</a></li>
+          <li><a href="#tech-stack">Tech Stack</a></li>
+          <li><a href="#links">Links</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero reveal" id="hero">
+      <p class="eyebrow">Data-aware Backend Engineer</p>
+      <h1>Jisu Kim</h1>
+      <p class="role">Backend Engineer</p>
+      <p class="tagline">I build reliable backend systems that connect data, business logic, and real user value.</p>
+      <p class="tagline-ko">데이터 분석가에서 시작해, 운영 가능한 백엔드 시스템과 LLM 서비스를 고민하는 엔지니어입니다.</p>
+      <div class="cta-group">
+        <a href="https://github.com/singingsandhill" target="_blank" rel="noopener noreferrer" aria-label="Visit Jisu Kim GitHub profile">GitHub</a>
+        <a href="https://velog.io/@singingsandhill/posts" target="_blank" rel="noopener noreferrer" aria-label="Visit Jisu Kim Velog posts">Velog</a>
+        <a href="mailto:jisu0259@naver.com" aria-label="Send email to Jisu Kim">Email</a>
+        <a href="https://jisus-gim.notion.site/jisus-gim" target="_blank" rel="noopener noreferrer" aria-label="Visit Jisu Kim Notion portfolio">Notion Portfolio</a>
+      </div>
+      <ul class="skill-chips" aria-label="Core skills">
+        <li>Python/Django</li><li>Java/Spring Boot</li><li>PostgreSQL</li><li>Redis</li>
+        <li>Kafka</li><li>Docker</li><li>Azure</li><li>LLM Ops</li>
+      </ul>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About</h2>
+      <p>I started my career as a data analyst and expanded into backend engineering. My current interests are backend reliability, distributed task queues, Redis/Celery operations, and LLM application observability. I enjoy tracing production issues from symptoms to root causes and turning them into more stable systems.</p>
+      <p class="ko-text">데이터를 이해하는 능력과 운영 환경의 문제를 끝까지 추적하는 태도를 강점으로 삼습니다.</p>
+    </section>
+
+    <section id="highlights" class="section reveal">
+      <h2>Engineering Notes from Real Problems</h2>
+      <div class="bento-grid">
+        <article class="card"><h3>Redis / Celery Incident Response</h3><p>Investigated Redis I/O bottlenecks and Celery task reliability issues in large file upload flows. Improved operational stability by reviewing persistence, broker/result-backend separation, and task queue behavior.</p></article>
+        <article class="card"><h3>LLM Response Reliability</h3><p>Improved Vertex AI Gemini response reliability by detecting silent MAX_TOKENS truncation and designing fallback-model retry paths.</p></article>
+        <article class="card"><h3>Celery Memory Optimization</h3><p>Analyzed Celery thread-pool memory retention with tracing tools and investigated leak paths affecting Kubernetes HPA scale-down behavior.</p></article>
+        <article class="card"><h3>Langfuse Observability Setup</h3><p>Built and troubleshot a self-hosted Langfuse v3 observability pipeline with Redis, MinIO, workers, and ClickHouse.</p></article>
+        <article class="card"><h3>Async I/O Performance</h3><p>Explored HTTP connection pooling, TLS handshake reuse, and per-stage latency profiling to reduce cross-cloud LLM call latency.</p></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Selected Projects</h2>
+      <p class="section-subtitle">Not many, but deeply built.</p>
+      <div class="project-list">
+        <article class="card project-card">
+          <h3>datedate</h3>
+          <p class="project-type">Calendar-based scheduling service</p>
+          <p>일정 후보를 공유하고 투표할 수 있는 가벼운 일정 조율 서비스입니다. 단순 기능 구현을 넘어 SEO, 국제화, GitHub Pages 친화적 배포 구조를 함께 고민했습니다.</p>
+          <ul>
+            <li>GitHub Pages-friendly static deployment</li>
+            <li>SEO metadata, sitemap, robots, and structured data improvements</li>
+            <li>KO/EN internationalization structure</li>
+            <li>Share-link based scheduling UX</li>
+          </ul>
+          <a href="https://github.com/singingsandhill/calendar" target="_blank" rel="noopener noreferrer" aria-label="Open datedate GitHub repository">GitHub Repository</a>
+        </article>
+        <article class="card project-card">
+          <h3>42.195KM</h3>
+          <p class="project-type">MSA-based running platform</p>
+          <p>Spring Boot, Kafka, Redis, Docker 기반의 러닝 플랫폼입니다. 대규모 트래픽, 이벤트 기반 처리, 분산 트랜잭션 흐름을 학습하고 적용한 프로젝트입니다.</p>
+          <ul>
+            <li>Microservice architecture</li>
+            <li>Kafka-based event processing</li>
+            <li>Redis-based state handling</li>
+            <li>Saga Pattern for distributed transaction consistency</li>
+            <li>Docker Compose based local integration environment</li>
+          </ul>
+          <a href="https://github.com/singingsandhill/42.195" target="_blank" rel="noopener noreferrer" aria-label="Open 42.195KM GitHub repository">GitHub Repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="career" class="section reveal">
+      <h2>Career Timeline</h2>
+      <ol class="timeline">
+        <li><h3>2025.08 - Present / Samil PwC AC / Software Engineer</h3><p>Internal control platform, Django, Redis, Celery, LLM operations</p></li>
+        <li><h3>2025.06 - 2025.07 / SeeSo / Backend Intern</h3><p>Backend engineering internship</p></li>
+        <li><h3>2022.03 - 2023.06 / BuiltOn / Data Analyst</h3><p>E-commerce market share model operation, Python, SQL, Tableau</p></li>
+        <li><h3>2024 / KB IT's Your Life / Full-stack Training</h3><p>Spring, Vue.js, MySQL</p></li>
+        <li><h3>2024 / KDT Hackathon / Award</h3><p>Personalized policy recommendation service</p></li>
+      </ol>
+    </section>
+
+    <section id="tech-stack" class="section reveal">
+      <h2>Tech Stack</h2>
+      <div class="stack-grid">
+        <article class="card"><h3>Backend</h3><p>Python, Django, Java, Spring Boot, REST API, JPA</p></article>
+        <article class="card"><h3>Data &amp; Database</h3><p>PostgreSQL, MySQL, SQL, Python, Tableau</p></article>
+        <article class="card"><h3>Infra &amp; Operations</h3><p>Docker, Redis, Kafka, Celery, Azure, GitHub Actions</p></article>
+        <article class="card"><h3>LLM &amp; Observability</h3><p>Vertex AI, Langfuse, prompt tracing, fallback handling</p></article>
+      </div>
+    </section>
+
+    <section id="links" class="section reveal">
+      <h2>Links &amp; Writing</h2>
+      <ul class="link-list">
+        <li><a href="https://github.com/singingsandhill" target="_blank" rel="noopener noreferrer" aria-label="Visit Jisu Kim GitHub profile">GitHub</a></li>
+        <li><a href="https://velog.io/@singingsandhill/posts" target="_blank" rel="noopener noreferrer" aria-label="Visit Jisu Kim Velog posts">Velog</a></li>
+        <li><a href="https://jisus-gim.notion.site/jisus-gim" target="_blank" rel="noopener noreferrer" aria-label="Visit Jisu Kim Notion portfolio">Notion Portfolio</a></li>
+        <li><a href="mailto:jisu0259@naver.com" aria-label="Send email to Jisu Kim">Email</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Jisu Kim. Built as a static GitHub Pages site.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
