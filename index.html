@@ -18,6 +18,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://singingsandhill.github.io/#person",
       "name": "Jisu Kim",
       "jobTitle": "Backend Engineer",
       "url": "https://singingsandhill.github.io/",
@@ -26,6 +27,25 @@
         "https://velog.io/@singingsandhill/posts",
         "https://jisus-gim.notion.site/jisus-gim"
       ]
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "DateDate",
+      "url": "https://datedate.site/",
+      "description": "Group scheduling web service: share one link, everyone marks the dates they can make, and the day that works for most people shows up at a glance.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "author": {
+        "@id": "https://singingsandhill.github.io/#person"
+      }
     }
   </script>
 </head>
@@ -87,16 +107,17 @@
       <p class="section-subtitle">Not many, but deeply built.</p>
       <div class="project-list">
         <article class="card project-card">
-          <h3>datedate</h3>
-          <p class="project-type">Calendar-based scheduling service</p>
-          <p>일정 후보를 공유하고 투표할 수 있는 가벼운 일정 조율 서비스입니다. 단순 기능 구현을 넘어 SEO, 국제화, GitHub Pages 친화적 배포 구조를 함께 고민했습니다.</p>
+          <h3>DateDate</h3>
+          <p class="project-type">Live group scheduling service, built and run solo · 약속 날짜 정하기</p>
+          <p>친구나 팀원이 각자 되는 날짜를 달력에 표시하면 모두 가능한 날이 한눈에 모이는 일정 조율 서비스로, 2025년 12월 공개 이후 계속 운영하고 있습니다. 기획과 개발부터 서버 배포·장애 대응, 검색 노출(SEO), GA4 분석까지 혼자 맡고 있습니다.</p>
           <ul>
-            <li>GitHub Pages-friendly static deployment</li>
-            <li>SEO metadata, sitemap, robots, and structured data improvements</li>
-            <li>KO/EN internationalization structure</li>
-            <li>Share-link based scheduling UX</li>
+            <li>Hexagonal Spring Boot 4 / Java 21 monolith with Thymeleaf SSR, 1,200+ automated tests, and 130+ ADRs</li>
+            <li>Docker Compose + nginx on one GCP e2-micro (1 GB RAM): CI-built images replaced on-server builds, with health-gated auto-rollback</li>
+            <li>Technical SEO built into the app: dynamic sitemap, hreflang/canonical rules, and page-level JSON-LD, tuned with Search Console data</li>
+            <li>Mobile-first share-link flow: no sign-up to create or join, and a save bar that stays pinned on phones</li>
           </ul>
-          <a href="https://github.com/singingsandhill/calendar" target="_blank" rel="noopener noreferrer" aria-label="Open datedate GitHub repository">GitHub Repository</a>
+          <a href="https://datedate.site/" target="_blank" rel="noopener" aria-label="Visit DateDate service">Visit DateDate</a> ·
+          <a href="https://github.com/singingsandhill/calendar" target="_blank" rel="noopener noreferrer" aria-label="Open DateDate GitHub repository">GitHub Repository</a>
         </article>
         <article class="card project-card">
           <h3>42.195KM</h3>
